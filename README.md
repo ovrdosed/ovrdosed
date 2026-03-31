@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">haii! usually around the roblox area or hermithill with friends or gf, but feel free to interact nonetheless ^_^ <br>
-i like hermitcraft / life series, guts & blackpowder, stardew valley, roblox admins (Specifically clockwork), tgc, laughability, and More.... <br>
+i like hermitcraft / life series, guts & blackpowder, stardew valley, grace, tgc, laughability, and More.... <br>
 no dni but i block / hide freely Idgaf if u weird u OUT 
   </p>
 
