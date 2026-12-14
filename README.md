@@ -7,7 +7,7 @@ i like hermitcraft / life series, guts & blackpowder, stardew valley, grace, tgc
 no dni but i block / hide freely Idgaf if u weird u OUT 
   </p>
 
-<p align="center"> <a href="https://sntry.cc/peanutbread">sntry</a> | <a href="https://pronouns.cc/@xelen">pronouns page</a> | <a href="https://open.spotify.com/user/n14t6wiswww3t93cr16urr51s">spotify</a> </p>
+all the stuf here is kind of really outdatjed but u shiuld color my tree Ok..?      https://colormytree.me/2026/01M9V2FWTXAEAQ228BPS42CR14
 
 <p align="center">
 <img width="659" height="98" src="https://file.garden/Zy-L3NCuUwZRDM5h/github%20divider">
