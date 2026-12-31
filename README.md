@@ -7,7 +7,8 @@ i like hermitcraft / life series, guts & blackpowder, stardew valley, grace, tgc
 no dni but i block / hide freely Idgaf if u weird u OUT 
   </p>
 
-all the stuf here is kind of really outdatjed #Sorry
+All of this si Kind Of OutDated and will be updated Eventually so at ur convience jus look at my strawpafe for now Ok? 
+https://samgladiatr.straw.page
 
 <p align="center">
 <img width="659" height="98" src="https://file.garden/Zy-L3NCuUwZRDM5h/github%20divider">
